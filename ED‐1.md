@@ -19,7 +19,7 @@
 | Motor Drivers | A4988 stepper motor driver modules |
 | Camera | 3MP camera module |
 | Lighting | LED strip illumination |
-| Power Supply | 12V DC adapter (proposed) |
+| Power Supply | 12V DC adapter |
 | Image Processing | Python and OpenCV |
 | 3D Reconstruction | COLMAP / Meshroom |
 | 3D Model Editing | Blender |
@@ -160,7 +160,7 @@ The A4988 driver controls the movement of the stepper motors by providing the re
 <details>
 <summary>11. Which camera is used?</summary>
 
-A 3MP camera module is included in the proposed Bill of Materials for image acquisition.
+A 3MP camera module is included in the proposed component list for image acquisition.
 
 </details>
 
@@ -234,28 +234,6 @@ The system is intended to scan suitable physical objects that fit on the rotatin
 
 </details>
 
-<details>
-<summary>22. What is the estimated component cost?</summary>
-
-The estimated cost of the major electronic and motion-control components listed in the current BOM is ₹4,715. Additional mechanical and miscellaneous expenses may apply.
-
-</details>
-
----
-
-## Project Cost Estimation
-
-| Sl. No. | Component | Quantity | Estimated Cost (₹) |
-| :---: | :--- | :---: | :---: |
-| 1 | ESP32-WROOM | 1 | 500 |
-| 2 | A4988 Stepper Motor Drivers | 2 | 170 |
-| 3 | NEMA 17 Stepper Motors | 2 | 1,500 |
-| 4 | 3MP Camera | 1 | 2,000 |
-| 5 | LED Strip (½ metre) | 1 | 145 |
-| 6 | 12V DC Adapter | 1 | 250 |
-| 7 | SG90 Servo Motor | 1 | 150 |
-| | **GRAND TOTAL** | | **₹4,715** |
-
 ---
 
 ## Expected Project Outcome
@@ -266,4 +244,4 @@ The system aims to provide an automated scanning platform that captures images f
 
 **Team Number:** 10  
 **Project Title:** Automated Photogrammetry and Digital Twin System
-`
+``
