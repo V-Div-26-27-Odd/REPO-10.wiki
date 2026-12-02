@@ -90,7 +90,7 @@ The following components are required for the development of the **SMARTSCAN –
 
 ## 2.7 Working Principle of the System
 
-The SMARTSCAN system operates through the coordinated movement of a rotating platform and a vertically moving camera assembly. The ESP32 controls two stepper motors and one servo motor. One stepper motor drives the lead screw to move the camera carriage vertically along the linear guide rail, while the second stepper motor controls the rotation of the object platform. The servo motor adjusts the camera tilt to capture images from different elevations and orientations.
+The system operates through the coordinated movement of a rotating platform and a vertically moving camera assembly. The ESP32 controls two stepper motors and one servo motor. One stepper motor drives the lead screw to move the camera carriage vertically along the linear guide rail, while the second stepper motor controls the rotation of the object platform. The servo motor adjusts the camera tilt to capture images from different elevations and orientations.
 
 The captured images are transferred to a computer for image-quality evaluation, photogrammetric processing and 3D reconstruction. The reconstructed model is then processed and displayed as an interactive Digital Twin for visualization, inspection and dimensional measurement.
 
