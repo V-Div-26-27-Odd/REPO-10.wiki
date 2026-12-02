@@ -71,32 +71,17 @@
 
 ```mermaid
 flowchart TD
-    A([Start]) --> B[Power ON the System]
-    B --> C[Initialize ESP32 Controller]
-    C --> D[Initialize Camera, Motors and Servo]
-    D --> E[Place Object on Rotating Platform]
-    E --> F[Set Scanning Parameters]
-
-    F --> G[Rotate Platform using Stepper Motor]
-    G --> H[Move Camera Vertically using Lead Screw]
-    H --> I[Adjust Camera Tilt using Servo]
-    I --> J[Capture Images]
-
-    J --> K[Store Images and Position Data]
-    K --> L[Check Image Quality and Coverage]
-
-    L --> M{Are Images Clear and Coverage Sufficient?}
-    M -- No --> N[Adjust Camera Position or Lighting]
-    N --> J
-
-    M -- Yes --> O[Process Images using OpenCV]
-    O --> P[Feature Extraction and Matching]
-    P --> Q[3D Reconstruction using COLMAP or Meshroom]
-    Q --> R[Generate 3D Model]
-    R --> S[Refine Model using Blender]
-    S --> T[Create Interactive Digital Twin]
-    T --> U[Display Model using Three.js]
-    U --> V([End])
+    A([Start]) --> B[Initialize ESP32 and Components]
+    B --> C[Place Object on Rotating Platform]
+    C --> D[Rotate Platform and Move Camera Vertically]
+    D --> E[Adjust Camera Tilt]
+    E --> F[Capture and Store Images]
+    F --> G{Image Quality Sufficient?}
+    G -- No --> D
+    G -- Yes --> H[Process Images]
+    H --> I[Generate 3D Model]
+    I --> J[Create Interactive Digital Twin]
+    J --> K([End])
 ```
 
 ---
@@ -107,10 +92,10 @@ flowchart TD
 | :---: | :--- | :--- |
 | 1 | System initialization | ESP32 |
 | 2 | Object positioning | Rotating platform |
-| 3 | Horizontal scanning | Stepper motor and motor driver |
+| 3 | Platform rotation | Stepper motor and driver |
 | 4 | Vertical camera movement | Stepper motor, lead screw and linear guide rail |
-| 5 | Camera tilt adjustment | SG90 servo motor |
-| 6 | Image acquisition | Camera module and LED lighting |
+| 5 | Camera tilt adjustment | Servo motor |
+| 6 | Image acquisition | Camera and LED lighting |
 | 7 | Image quality checking | Python and OpenCV |
 | 8 | Image processing | OpenCV |
 | 9 | 3D reconstruction | COLMAP / Meshroom |
@@ -121,10 +106,11 @@ flowchart TD
 
 ## Expected Outcome
 
-The proposed system aims to automate the process of capturing images of physical objects from multiple viewpoints. The captured images will be processed using photogrammetry techniques to generate a 3D model. The final model will be refined and displayed as an interactive Digital Twin.
+The proposed system aims to automate image capture of physical objects from multiple viewpoints. The captured images will be processed using photogrammetry techniques to generate a 3D model. The final model will be refined and displayed as an interactive Digital Twin.
 
 ---
 
-**Team Number:** 10  
+**Team Number:** 10
+
 **Project Title:** Automated Photogrammetry and Digital Twin System
 `
