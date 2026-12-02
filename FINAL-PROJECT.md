@@ -180,7 +180,7 @@ The system combines camera positioning, automated image capture and photogrammet
 
 **TEAM NUMBER – 10**  
 **PROJECT: AUTOMATED PHOTOGRAMMETRY AND DIGITAL TWIN SYSTEM**`
-# My Drawing
+![alt](url)# My Drawing
 
 Here is my drawing:
 
